@@ -12,4 +12,6 @@ def Set_Color(cnv):
 def Set_Width(cnv):
     global width
     width = cnv
-Canvas_draw=1
+# def Canvas_Draw(event):
+def Mode_Draw(event):
+    canvas.create_circle(width)
