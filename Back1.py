@@ -1,6 +1,6 @@
 mode = "Draw"
 color = "black"
-canvas
+canvas = 0
 width = 1
 mode=0
 def Set_Canvas(cnv):
