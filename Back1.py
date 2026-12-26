@@ -14,10 +14,9 @@ def Set_Width(cnv):
     width = cnv
 # def Canvas_Draw(event):
 def Mode_Draw(event):
-    canvas.create_oval(event.x-width, event.y-width,event.x+width, event.y+width)
+    canvas.create_oval(event.x-width, event.y-width,event.x+width, event.y+width, fill = color, outline=color)
 def Set_Mode(m):
     global mode
     mode = m
-def Mode_Rubber(event)
-    global r
-    rubber = r
+def Mode_Rubber(event):
+    canvas.create_oval(event.x-width, event.y-width,event.x+width, event.y+width, fill = color, outline=white)
