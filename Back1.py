@@ -20,3 +20,4 @@ def Set_Mode(m):
     mode = m
 def Mode_Rubber(event):
     canvas.create_oval(event.x-width, event.y-width,event.x+width, event.y+width, fill = color, outline=white)
+def Canvas_Draw(event):
