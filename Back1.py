@@ -1,0 +1,11 @@
+mode = "Draw"
+color = "black"
+canvas
+width = 1
+mode=0
+def Set_Canvas(cnv):
+    global canvas
+    canvas = cnv
+def Set_Color(cnv):
+    global canvas
+    canvas = cnv
