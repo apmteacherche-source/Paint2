@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ed93da57-caef-4281-b027-940e2a95493d" name="Changes" comment="67214">
+    <list default="true" id="ed93da57-caef-4281-b027-940e2a95493d" name="Changes" comment="Merge remote-tracking branch 'origin/master'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Back1.py" beforeDir="false" afterPath="$PROJECT_DIR$/Back1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -84,19 +85,6 @@
       <option name="presentableId" value="Default" />
       <updated>1798277874783</updated>
     </task>
-    <task id="LOCAL-00001" summary="67214">
-      <option name="closed" value="true" />
-      <created>1798283942695</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1798283942695</updated>
-    </task>
-    <option name="localTasksCounter" value="2" />
     <servers />
-  </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="67214" />
-    <option name="LAST_COMMIT_MESSAGE" value="67214" />
   </component>
 </project>
