@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AutoImportSettings">
-    <option name="autoReloadType" value="SELECTIVE" />
-  </component>
   <component name="ChangeListManager">
-    <list default="true" id="ed93da57-caef-4281-b027-940e2a95493d" name="Changes" comment="dobavili kurinoe file">
+    <list default="true" id="ed93da57-caef-4281-b027-940e2a95493d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Back2.py" beforeDir="false" afterPath="$PROJECT_DIR$/Back2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Back-1.py" beforeDir="false" afterPath="$PROJECT_DIR$/Back1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Back-2.py" beforeDir="false" afterPath="$PROJECT_DIR$/Back2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Main.py" beforeDir="false" afterPath="$PROJECT_DIR$/Main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,7 +53,6 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="SDK_NAME" value="Python 3.13 (PythonProject)" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
@@ -85,28 +83,6 @@
       <option name="presentableId" value="Default" />
       <updated>1798277874783</updated>
     </task>
-    <task id="LOCAL-00001" summary="dobavili burmaldy">
-      <option name="closed" value="true" />
-      <created>1798279870878</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1798279870878</updated>
-    </task>
-    <task id="LOCAL-00002" summary="dobavili kurinoe file">
-      <option name="closed" value="true" />
-      <created>1798282094510</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1798282094510</updated>
-    </task>
-    <option name="localTasksCounter" value="3" />
     <servers />
-  </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="dobavili burmaldy" />
-    <MESSAGE value="dobavili kurinoe file" />
-    <option name="LAST_COMMIT_MESSAGE" value="dobavili kurinoe file" />
   </component>
 </project>
