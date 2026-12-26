@@ -7,5 +7,9 @@ def Set_Canvas(cnv):
     global canvas
     canvas = cnv
 def Set_Color(cnv):
-    global canvas
-    canvas = cnv
+    global color
+    color = cnv
+def Set_Width(cnv):
+    global width
+    width = cnv
+Canvas_draw=1
